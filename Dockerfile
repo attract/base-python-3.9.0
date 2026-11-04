@@ -37,7 +37,7 @@ RUN echo "apt-bust: ${APT_BUST}" \
 RUN pip install --upgrade pip "wheel>=0.46.2" "setuptools>=78.1.1"
 
 # install poetry (2.x required for CVE-2026-34591 fix)
-RUN pip install poetry==2.3.4
+RUN pip install poetry==2.5.1
 
 # Create non-root user for security
 RUN groupadd -r django_group && useradd -r -g django_group -m -d /home/django_user django_user \
